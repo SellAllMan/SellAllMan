@@ -1,5 +1,5 @@
 {
- "key": "db907167",
+ "key": "5c4525e3",
  "stars": 0,
  "contributions": 96,
  "repos": 9,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
